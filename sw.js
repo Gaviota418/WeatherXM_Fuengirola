@@ -1,6 +1,6 @@
 /* Service worker Buitenweer Fuengirola: app opent ook zonder netwerk.
    De weerdata zelf wordt NIET hier bewaard (dat doet de app: laatste data in het geheugen van de app). */
-const VERSIE = "bw-1";
+const VERSIE = "bw-2";
 const BASIS = ["./", "./index.html", "./config.js", "./manifest.webmanifest", "./icoon-180.png", "./icoon-192.png", "./icoon-512.png"];
 
 self.addEventListener("install", e => {
